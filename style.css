@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fff;
+}
+
+.container {
+    width: 600px;
+    margin: 30px auto;
+   font-size: 11px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
+.bold{
+    font-weight: bolder;
+}
